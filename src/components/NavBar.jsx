@@ -168,6 +168,42 @@ export const Navbar = () => {
             {location.pathname === "/Teams" && <span style={activeIndicatorStyle} />}
           </Link>
         </li>
+        <li>
+          <Link 
+            to="/UserStateDemo1" 
+            style={location.pathname === "/UserStateDemo1" ? activeNavLinkStyle : navLinkStyle}
+          >
+            UserState1
+            {location.pathname === "/UserStateDemo1" && <span style={activeIndicatorStyle} />}
+          </Link>
+        </li>
+        <li>
+          <Link 
+            to="/UserStateDemo2" 
+            style={location.pathname === "/UserStateDemo2" ? activeNavLinkStyle : navLinkStyle}
+          >
+            UserState2
+            {location.pathname === "/UserStateDemo2" && <span style={activeIndicatorStyle} />}
+          </Link>
+        </li>
+        <li>
+          <Link 
+            to="/UserStateDemo3" 
+            style={location.pathname === "/UserStateDemo3" ? activeNavLinkStyle : navLinkStyle}
+          >
+            Userstate3
+            {location.pathname === "/UserStateDemo3" && <span style={activeIndicatorStyle} />}
+          </Link>
+        </li>
+        <li>
+          <Link 
+            to="/FunctionDemo" 
+            style={location.pathname === "/FunctionDemo" ? activeNavLinkStyle : navLinkStyle}
+          >
+            FunctionDemo
+            {location.pathname === "/FunctionDemo" && <span style={activeIndicatorStyle} />}
+          </Link>
+        </li>
         
       </ul>
     </nav>

@@ -18,7 +18,10 @@ import { Error } from "./Components/Error";
 import { Watch } from "./Components/Watch";
 import { Teams } from "./Components/Teams";
 import { TeamDetail } from "./Components/TeamDetails";
-
+import { UseStateDemo1 } from "./components/UseStateDemo1";
+import { UseStateDemo2 } from "./components/UseStateDemo2";
+import { UseStateDemo3 } from "./components/UseStateDemo3";
+import { FunctionDemo } from "./components/FunctionDemo";
 
 function App() {
   return (
@@ -37,6 +40,10 @@ function App() {
         <Route path="/watch/:name" element = {<Watch/>}></Route>
         <Route path="/teams" element={<Teams />} />
   <Route path="/teamdetail/:teamname" element={<TeamDetail />} />
+  <Route path="/UserStateDemo1" element={<UseStateDemo1/>} />
+  <Route path="/UserStateDemo2" element={<UseStateDemo2 />} />
+  <Route path="/UserStateDemo3" element={<UseStateDemo3 />} />
+  <Route path="/FunctionDemo" element={<FunctionDemo />} />
       </Routes>
     </div>
   );
