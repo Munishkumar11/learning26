@@ -18,10 +18,15 @@ import { Error } from "./Components/Error";
 import { Watch } from "./Components/Watch";
 import { Teams } from "./Components/Teams";
 import { TeamDetail } from "./Components/TeamDetails";
-import { UseStateDemo1 } from "./components/UseStateDemo1";
-import { UseStateDemo2 } from "./components/UseStateDemo2";
-import { UseStateDemo3 } from "./components/UseStateDemo3";
-import { FunctionDemo } from "./components/FunctionDemo";
+import { UseStateDemo1 } from "./Components/UseStateDemo1";
+import { UseStateDemo2 } from "./Components/UseStateDemo2";
+import { UseStateDemo3 } from "./Components/UseStateDemo3";
+import { FunctionDemo } from "./Components/FunctionDemo";
+import { Employees } from "./Components/Employees";
+import { EmployeeList } from "./Components/EmployeeList";
+import { SubEmployeeList } from "./Components/SubEmployeeList";
+import { InputDemo } from "./Components/InputDemo";
+
 
 function App() {
   return (
@@ -40,10 +45,15 @@ function App() {
         <Route path="/watch/:name" element = {<Watch/>}></Route>
         <Route path="/teams" element={<Teams />} />
   <Route path="/teamdetail/:teamname" element={<TeamDetail />} />
-  <Route path="/UserStateDemo1" element={<UseStateDemo1/>} />
-  <Route path="/UserStateDemo2" element={<UseStateDemo2 />} />
-  <Route path="/UserStateDemo3" element={<UseStateDemo3 />} />
+  <Route path="/UseState1" element={<UseStateDemo1/>} />
+  <Route path="/UseState2" element={<UseStateDemo2 />} />
+  <Route path="/UseState3" element={<UseStateDemo3 />} />
   <Route path="/FunctionDemo" element={<FunctionDemo />} />
+  <Route path="/Employees" element={<Employees/>} />
+  <Route path="/EmployeeList" element={<EmployeeList/>} />
+  <Route path="/SubEmployeeList" element={<SubEmployeeList/>} />
+  <Route path="/InputDemo" element={<InputDemo/>} />
+  
       </Routes>
     </div>
   );

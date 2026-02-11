@@ -1,5 +1,5 @@
-
 import React, { useState } from "react";
+import { CardComponent } from "./CardComponent";
 
 export const FunctionDemo = () => {
 
@@ -36,7 +36,7 @@ export const FunctionDemo = () => {
   };
 
   return (
-    <div style={{ textAlign: "center", padding:80 }}>
+    <div style={{ textAlign: "center" }}>
       <h1>Function Demo</h1>
 
       <h2>Count: {count}</h2>
@@ -64,6 +64,8 @@ export const FunctionDemo = () => {
       <br /><br />
 
       <button onClick={increaseCount}>INCREASE COUNT</button>
+
+       <CardComponent title="FUN DEMO 1" description="FUN DEMO 1 component"></CardComponent>
     </div>
   );
 };
