@@ -325,7 +325,25 @@ export const Navbar = () => {
             {location.pathname === "/ApiDemo4 " && <span style={activeIndicatorStyle} />}
           </Link>
         </li>
-
+ <li>
+          <Link 
+            to="/OmdbSearch" 
+            style={location.pathname === "/OmdbSearch" ? activeNavLinkStyle : navLinkStyle}
+          >
+            OmdbSearch
+            {location.pathname === "/OmdbSearch  " && <span style={activeIndicatorStyle} />}
+          </Link>
+        </li>
+        <li>
+          <Link 
+            to="/ApiDemo5" 
+            style={location.pathname === "/ApiDemo5" ? activeNavLinkStyle : navLinkStyle}
+          >
+            ApiDemo5
+            {location.pathname === "/ApiDemo4  " && <span style={activeIndicatorStyle} />}
+          </Link>
+        </li>
+    
         
       </ul>
     </nav>
